@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400..700&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+
+<body>
+    <main>
+        <section class="general-section">
+            <nav class="navbar">
+                <h1 class="navbar-brand">
+                    <i class="fa-solid fa-warehouse"></i> International Library
+                </h1>
+                <ul class="menu">
+                    <li><a href="#" class="open-form">Add New Book</a></li>
+                    <li><a href="#controls">Filters</a></li>
+                    <li><a href="#booksContainer">Books</a></li>
+                </ul>
+                <button class="menu-btn"><i class="fa-solid fa-bars"></i></button>
+            </nav>
+            <ul class="navMenu">
+                    <li><a href="#" class="open-form">Add New Book</a></li>
+                    <li><a href="#controls">Filters</a></li>
+                    <li><a href="#booksContainer">Books</a></li>
+            </ul>
+            <!---------------------------------add-section-------------------------->
+            <section id="controls">
+                <div class="container">
+                    <h1 class="title-style"><i class="fa-solid fa-filter"></i> Category Filters</h1>
+                    <div class="library-controls">
+                        <!-- شريط البحث -->
+                        <div class="searchInput-group"> 
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" id="searchInput" placeholder="Search by book title or author..." />
+                        </div>
+                        <!-- فلتر حسب الفئة -->
+                        <select id="categoryFilter">
+                            <option value="">Search by Categories</option>
+                            <option value="Novels">Novels</option>
+                            <option value="Academic & Educational">Academic & Educational</option>
+                            <option value="History">History</option>
+                            <option value="Science">Science</option>
+                            <option value="Art">Art</option>
+                        </select>
+                        <div class="Filter-btn">
+                        <button class="search-btn btn-style">Search</button>
+                        <button id="openFormBtn" class="open-btn btn-style open-form">
+                            <i class="fa-solid fa-plus"></i>
+                            Add New
+                        </button>
+                        </div>
+                    </div>
+                </div>
+                <div id="FormWindow">
+                    <form id="addForm">
+                        <button type="button" id="closeBtn" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+                        <h3 class="form-title title-style">
+                            <i class="fa-solid fa-circle-plus"></i>
+                            Add New Book
+                        </h3>
+
+                        <div class="form-grid">
+
+                            <div class="form-group">
+                                <label for="bookName">Book Name</label>
+                                <input type="text" id="bookName" placeholder="Enter Book name" required />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bookAuthor">Book Author</label>
+                                <input type="text" id="bookAuthor" placeholder="Enter Book author name" required />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bookCategory">Category</label>
+                                <select id="bookCategory" required>
+                                    <option value="">Select Category</option>
+                                    <option value="Novels">Novels</option>
+                                    <option value="Academic & Educational">Academic & Educational</option>
+                                    <option value="History">History</option>
+                                    <option value="Science">Science</option>
+                                    <option value="Art">Art</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bookImage">Image URL</label>
+                                <input type="text" id="bookImage" placeholder="https://example.com/image.jpg"
+                                    required />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="locationCode">Location Code</label>
+                                <input type="text" id="locationCode" placeholder="Enter Book Location Code" />
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label>
+                                    <input type="checkbox" id="isAvailable">
+                                    Available
+                                </label>
+                            </div>
+
+                        </div>
+
+                        <button type="submit" class="submit-btn btn-style">
+                            <i class="fa-solid fa-plus"></i>
+                            Add Book
+                        </button>
+
+                    </form>
+                </div>
+            </section>
+                    <!---------------------------------book-gallery section-------------------------->
+        <section>
+            <div class="container book-pakage">
+            <h1 class="title-style"><i class="fa-solid fa-book"></i> Books Gallery</h1>
+            <div id="booksContainer" class="books-container">
+            </div>
+            </div>
+        </section>
+
+        <!----------------------- Footer --------------------------->
+        <footer>
+            <div>
+                <p>
+                    © 2026 create by Eng.Rasha Hatoum / All rights reserved
+                </p>
+            </div>
+        </footer>
+    </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/js/all.min.js"></script>
+    <script type="module" src="./assets/script/main.js"></script>
+</body>
+
+</html>
